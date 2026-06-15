@@ -1,4 +1,4 @@
-# FPGA Based Electronic Voting Machine (EVM) using Verilog
+# Electronic Voting Machine (EVM) using Verilog
 
 ## Overview
 
