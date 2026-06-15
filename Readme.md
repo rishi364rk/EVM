@@ -4,8 +4,6 @@
 
 This project implements a simple **Electronic Voting Machine (EVM)** using Verilog HDL. The design allows users to cast votes for four different candidates using push buttons. The system also provides a result display mode to view the vote count of each candidate.
 
-The project is designed for FPGA implementation and simulation using tools such as Vivado.
-
 ---
 
 ## Features
@@ -15,7 +13,6 @@ The project is designed for FPGA implementation and simulation using tools such 
 * Vote validation through button press duration checking
 * Vote counting and storage
 * Result display mode
-* LED indication when a vote is successfully registered
 * Fully synthesizable Verilog design
 
 ---
@@ -116,7 +113,6 @@ The testbench performs the following operations:
 2. Vote casting for different candidates.
 3. Multiple vote scenarios.
 4. Result mode activation.
-5. Displaying vote counts through LEDs.
 
 Run the simulation using:
 
@@ -153,7 +149,6 @@ button2 pressed
 
 * Verilog HDL
 * Xilinx Vivado
-* FPGA Development Board
 
 ---
 
